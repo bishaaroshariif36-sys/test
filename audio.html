@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>audio</title>
+    <style>
+        
+        .continer {
+            margin: auto;
+            width: 80%;
+            margin-left: auto;
+            margin-left: auto;
+            
+            padding: 10px;
+            display: flex;
+            gap: 30px;
+            height: 195px;
+            flex-wrap: wrap;
+        }
+
+        .kor audio {
+            background-color: bisque;
+            width: 300px;
+        }
+
+        .h1 {
+            background-color: cyan;
+            width: 80%;
+            text-align: center;
+            margin: 20px auto;
+        }
+
+        a {
+            text-decoration: none;
+            padding: 12px;
+            font-weight: bold;
+
+
+        }
+
+        nav {
+            float: center;
+            width: 80%;
+            margin: 20px auto;
+            background-color: rgb(110, 192, 243);
+            text-align: center;
+        }
+
+        a:hover {
+            color: black;
+        }
+
+        @media(max-width:480px) {
+            .sawirada {
+                width: 100%;
+            }
+        }
+
+        /* tablet */
+        @media(max-width:768px) {
+            .sawirada {
+                width: 45%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <a href="./index.html">home</a>&nbsp;&nbsp;
+        <a href="./audio.html">audio</a>&nbsp;&nbsp;
+    </nav>
+    <div class="h1">
+        <h1>my answers</h1>
+    </div>
+    <div class="continer">
+
+        <div class="kor">
+            <h2>answer one</h2>
+            <audio src="./audio/suasha 1aad.ogg" controls></audio>
+        </div>
+        <div class="kor">
+            <h2>answer two "a"</h2>
+            <audio src="./audio/suasha 2aad.ogg" controls></audio>
+        </div>
+        <div class="kor">
+            <h2>answer two "b"</h2>
+            <audio src="./audio/suasha 3aad.ogg" controls></audio>
+        </div>
+        <div class="kor">
+            <h2>answer two "c"</h2>
+            <audio src="./audio/suasha 4aad.ogg" controls></audio>
+        </div>
+    </div>
+</body>
+
+</html>
